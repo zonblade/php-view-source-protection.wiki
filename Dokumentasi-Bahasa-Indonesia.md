@@ -1,7 +1,6 @@
 ## Tested
-NATIVE<br>
+NATIVE
 
-<br>
 ## Cara Penggunaan viewsource_noparam
 <br>
 cocok untuk website single page<br>
