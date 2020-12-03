@@ -4,8 +4,8 @@ view_source_lock($var,$get_param,$get_value,$view_path,$load,$error);
 <br>
 <br>
 <b>$var</b> : true/false, kalau true aktif kalau false ya gak aktif,<br>
-<b>$get_param</b> : domain.com/?<param>= , nah dapetin param nya ini.<br>
-<b>$get_value</b> : domain.com/?<param>=<value>, dapetin valuenya ini,<br>
+<b>$get_param</b> : domain.com/?PARAM= , nah dapetin param nya ini.<br>
+<b>$get_value</b> : domain.com/?PARAM=VALUE, dapetin valuenya ini,<br>
 contoh kalau halaman mau ditampilkan pada domain.com/?<b>halaman=home</b><br>
 maka $get_param adalah <i>halaman</i>,<br>
 dan $get_value adalah <i>home</i><br>
