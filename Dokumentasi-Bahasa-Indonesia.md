@@ -13,9 +13,9 @@ require __DIR__."/viewsource_noparam.php";<br>
 $protect = new vsp();<br>
 $protect->render_opt(true/false,$path,$key);<br>
 $protect->render_load();<br>
+$protect->inspect(true);<br>
 $protect->loader($loader,0); <br>
 $protect->start();<br>
-$protect->inspect(true);<br>
 $protect->stop();<br>
 
 <br><br>
