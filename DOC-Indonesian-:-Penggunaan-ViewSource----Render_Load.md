@@ -1,7 +1,7 @@
 ## Tested
 NATIVE
 
-## Cara Penggunaan viewsource_noparam
+## Cara Penggunaan viewsource.php
 <br>
 cocok untuk website single page<br>
 maupun desain kode standalone tanpa parameter<br>
