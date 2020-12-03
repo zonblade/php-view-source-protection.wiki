@@ -8,7 +8,7 @@ maupun desain kode standalone tanpa parameter<br>
 <br>
 contoh struktur kode:
 <br><br>
-require \_\_DIR\_\_."/viewsource_noparam.php";<br>
+require __DIR__."/viewsource_noparam.php";<br>
 <br>
 $protect = new vsp();<br>
 $protect->render_opt(true/false,$path,$key);<br>
