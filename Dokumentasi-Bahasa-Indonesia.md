@@ -24,7 +24,7 @@ $syntax = new vsp();<br>
 
 
 $protect->render_opt(true/false,$path,$key);<br>
-<b>true/false</b> : true jika ingin melakukan metode render, false jika ingin melakukan metode lama.<br>
+<b>true/false</b> : true jika ingin melakukan metode render menggunakan JS,<br> false jika ingin melakukan render tanpa JS.<br>
 <b>$path</b> : adalah dimana view website mu!.<br>
 <b>$key</b> : definisikan keymu disini.<br><br>
 
