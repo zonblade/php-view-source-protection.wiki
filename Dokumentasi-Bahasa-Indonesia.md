@@ -1,7 +1,7 @@
 ## Cara penggunaan viewsource_protect
 cocok untuk website yang menyediakan view berdasarkan $_GET<br>
 <br>jangan lupa di require sebelum jalanin<br>
-require \_\_DIR\_\_."/viewsource_noparam.php";<br>
+require \_\_DIR\_\_."/viewsource_protect.php";<br>
 view_source_lock($var,$get_param,$get_value,$view_path,$load,$error);
 <br>
 <br>
