@@ -16,7 +16,8 @@ jika mengisi <b>&dir</b> maka path yang ditentukan tersbut yang akan muncul.<br>
 jika mengisi <b>&loader</b> maka loader yang ditentukan tersbut yang akan muncul.
 <br><br>
 <b>vsp_init($param);</b><br>
-fitur ini sangat berguna untuk mengelabui bug refresh pada viewsource<br><br>
+fitur ini sangat berguna untuk mengelabui bug refresh pada viewsource<br>
+*Taruh tepat dibawah vsp_start()*<br><br>
 # contoh kode 1
 
 require "/viewsource_switch.php";<br>
