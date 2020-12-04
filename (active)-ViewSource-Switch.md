@@ -14,13 +14,20 @@ jika mengisi <b>&loader</b> maka loader yang ditentukan tersbut yang akan muncul
 # contoh kode 1
 
 require "/viewsource_switch.php";<br>
+vsp_kill();<br>
 vsp_inspect(true);<br>
-vsp_start('about',false,\_\_DIR\__."/loader.php");<br>
+vsp_start('about',false,__DIR__."/loader.php");<br>
+vsp_init('about);<br>
 /\*kode berjalan dibawah vsp_start\*/<br>
-echo 'maka kode ini akan berjalan, dan memiliki loader, kalau gakmau tinggal diganti ke false';
+echo 'maka kode ini akan berjalan, dan memiliki loader, kalau gakmau tinggal diganti ke false';<br>
+!php<br>
+vsp_kill();<br><br>
 # contoh kode 2
 
+<br>
 require "/viewsource_switch.php";<br>
+vsp_kill();<br>
 vsp_inspect(true);<br>
-vsp_start('about',\_\_DIR\__."/view_about.php",\_\_DIR\__."/loader.php");<br>
+vsp_start('about',__DIR__."/view_about.php",__DIR__."/loader.php");<br>
+vsp_init('about);<br>
 /\*kode dibawah ini tidak akan berjalan, dan akan menjalankan kode view_about tersebut\*/<br>
