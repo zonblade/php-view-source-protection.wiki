@@ -20,7 +20,6 @@ vsp_start('about',false,__DIR__."/loader.php");<br>
 vsp_init('about);<br>
 /\*kode berjalan dibawah vsp_start\*/<br>
 echo 'maka kode ini akan berjalan, dan memiliki loader, kalau gakmau tinggal diganti ke false';<br>
-!php<br>
 vsp_kill();<br><br>
 # contoh kode 2
 
