@@ -4,7 +4,7 @@ viewsource clean.<br>
 *Untuk mengelabui refresh bug milik firefox, gunakan vsp_kill() di awal kode dibawah require dan di akhir kode.*<br>
 *abaikan PHP warning tentang session*<br><br>
 
-# fitur
+# fitur (naked) v2.0.2 UP
 <b>vsp_inspect(true/false)</b><br>
 jika <b>true</b> maka F12 dan klik kanan akan ter-disable.
 <br><br>
@@ -18,7 +18,12 @@ jika mengisi <b>&loader</b> maka loader yang ditentukan tersbut yang akan muncul
 <b>vsp_init($param);</b><br>
 fitur ini sangat berguna untuk mengelabui bug refresh pada viewsource<br>
 *Taruh tepat dibawah vsp_start()*<br><br>
-# contoh kode 1
+
+# fitur (builder) v2.0.3 UP
+
+soon
+
+# contoh kode 1 (open naked version)
 
 require "/viewsource_switch.php";<br>
 $param = 'about';
@@ -29,7 +34,7 @@ vsp_init($param);<br>
 /\*kode berjalan dibawah vsp_start\*/<br>
 echo 'maka kode ini akan berjalan, dan memiliki loader, kalau gakmau tinggal diganti ke false';<br>
 vsp_kill();<br><br>
-# contoh kode 2
+# contoh kode 2 (close naked version)
 
 <br>
 require "/viewsource_switch.php";<br>
@@ -40,3 +45,20 @@ vsp_start($param,__DIR__."/view_about.php",__DIR__."/loader.php");<br>
 vsp_init($param);<br>
 vsp_kill();<br>
 /*kode dibawah ini tidak akan berjalan, dan akan menjalankan kode view_about tersebut*/<br>
+<br>
+
+# contoh kode 3 (builder version, most safe)
+
+<br>
+penjelasan ada diatas.
+<br>
+require __DIR__."/viewsource_clean.php";<br>
+vsp_kill();<br>
+vsp_inspect(false);<br>
+vsp_loader(__DIR__."/view/loader.html");<br>
+vsp_builder('load'     ,'home'      ,__DIR__."/view/home.html"      ,true);<br>
+vsp_builder('load'     ,'about'     ,__DIR__."/view/about.html"     ,true);<br>
+vsp_builder('load'     ,'clean'     ,__DIR__."/view/clean.html"     ,false);<br>
+vsp_builder('redirect'  ,'google'    ,'https://google.com'           ,true);<br>
+vsp_default(true        ,"redirect"  ,"home");<br>
+vsp_kill();
