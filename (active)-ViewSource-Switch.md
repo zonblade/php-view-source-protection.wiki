@@ -9,8 +9,10 @@ viewsource clean.<br>
 vsp_inspect(true/false);
 ```
 > jika <b>true</b> maka F12 dan klik kanan akan ter-disable.<br>
-<b>vsp_start($param,false/$dir,false/$loader);</b><br>
-<b>$param</b> = contoh domain.com/?PARAM misal diisi <i>about</i><br>
+```
+vsp_start($param,false/$dir,false/$loader);
+```
+> <b>$param</b> = contoh domain.com/?PARAM misal diisi <i>about</i><br>
 <b>false/$dir</b> = jika <i>false</i> maka kode yang berada dibawah <u>vsp_start</u> akan berjalan<br>
 jika mengisi <b>&dir</b> maka path yang ditentukan tersbut yang akan muncul.<br>
 <b>false/$loader</b> = jika <i>false</i> maka view loader kalian tidak akan berjalan<br>
