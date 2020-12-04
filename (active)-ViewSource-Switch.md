@@ -70,7 +70,9 @@ vsp_builder('redirect' ,$param    ,$url_redirect ,true/false);<br>
 <i>false</i> -> redirect akan diabaikan<br>
 
 ### DefaultSet
-wajib ditempatkan paling bawah sebelum vsp_kill();
+wajib ditempatkan paling bawah sebelum vsp_kill();<br>
+menjadi aksess utama selain parameter yang sudah didefinisikan pada vsp_builder();<br>
+yang artinya jika memasukan paramter selain yang terdefinisi, fungsi vsp_default() akan jalan<br>
 
 ### DefaultSet Type 1 (bypass/file)
 
