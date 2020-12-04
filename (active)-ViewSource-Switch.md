@@ -21,12 +21,39 @@ fitur ini sangat berguna untuk mengelabui bug refresh pada viewsource<br>
 
 # fitur (builder) v2.0.3 UP
 
-soon
+### Builder Loader
+
+vsp_loader($loader_path);<br>
+sesuai namanya untuk ngeload, loader page/animasi.<br>
+
+### Builder Type 1 (load)
+
+vsp_builder(<b>TYPE</b>     ,<b>PARAM</b>    ,<b>FILE_PATH</b>  ,<b>LOADER</b>);<br>
+vsp_builder('load'     ,$param     ,$file_path   ,true/false);<br>
+<b>TYPE</b>     ,
+<b>PARAM</b>    ,
+<br>
+<b>FILE_PATH</b>  ,
+<br>
+<b>LOADER</b><br>
+### Builder Type 2 (redirect)
+
+vsp_builder(<b>TYPE</b>     ,<b>PARAM</b>    ,<b>URL</b>  ,<b>ACTIVE</b>);<br>
+vsp_builder('redirect' ,$param    ,$url_redirect ,true/false);<br>
+
+### DefaultSet Type 1 (bypass/file)
+
+vsp_default(true/false,$file_path  ,true/false);<br>
+
+### DefaultSet Type 2 (redirect)
+
+vsp_default(true/false,"redirect"  ,$url);<br>
+
 
 # contoh kode 1 (open naked version)
 
 require "/viewsource_switch.php";<br>
-$param = 'about';
+$param = 'about';<br
 vsp_kill();<br>
 vsp_inspect(true);<br>
 vsp_start($param,false,\_\_DIR\_\_."/loader.php");<br>
@@ -38,7 +65,7 @@ vsp_kill();<br><br>
 
 <br>
 require "/viewsource_switch.php";<br>
-$param = 'about';
+$param = 'about';<br>
 vsp_kill();<br>
 vsp_inspect(true);<br>
 vsp_start($param,__DIR__."/view_about.php",__DIR__."/loader.php");<br>
