@@ -1,7 +1,7 @@
 # tested
 Chrome, IE, Opera, Firefox, Edge, most of modern browser<br>
 viewsource clean.<br>
-*Untuk mengelabui refresh bug milik firefox, gunakan vsp_kill() di awal kode dan di akhir kode.*<br>
+*Untuk mengelabui refresh bug milik firefox, gunakan vsp_kill() di awal kode dibawah require dan di akhir kode.*<br>
 *abaikan PHP warning tentang session*<br><br>
 
 # fitur
