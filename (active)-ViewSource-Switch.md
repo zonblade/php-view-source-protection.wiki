@@ -109,7 +109,7 @@ dan ingin parameter selain home di redirect ke home, berarti diisi 'home' untuk 
 # contoh kode 1 (open naked version)
 
 require "/viewsource_switch.php";<br>
-$param = 'about';<br
+$param = 'about';<br>
 vsp_kill();<br>
 vsp_inspect(true);<br>
 vsp_start($param,false,\_\_DIR\_\_."/loader.php");<br>
