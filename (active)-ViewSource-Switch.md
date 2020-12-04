@@ -16,7 +16,7 @@ jika mengisi <b>&loader</b> maka loader yang ditentukan tersbut yang akan muncul
 require "/viewsource_switch.php";<br>
 vsp_kill();<br>
 vsp_inspect(true);<br>
-vsp_start('about',false,__DIR__."/loader.php");<br>
+vsp_start('about',false,\_\_DIR\_\_."/loader.php");<br>
 vsp_init('about);<br>
 /\*kode berjalan dibawah vsp_start\*/<br>
 echo 'maka kode ini akan berjalan, dan memiliki loader, kalau gakmau tinggal diganti ke false';<br>
@@ -29,4 +29,5 @@ vsp_kill();<br>
 vsp_inspect(true);<br>
 vsp_start('about',__DIR__."/view_about.php",__DIR__."/loader.php");<br>
 vsp_init('about);<br>
-/\*kode dibawah ini tidak akan berjalan, dan akan menjalankan kode view_about tersebut\*/<br>
+vsp_kill();<br>
+/*kode dibawah ini tidak akan berjalan, dan akan menjalankan kode view_about tersebut*/<br>
