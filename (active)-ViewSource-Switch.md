@@ -4,6 +4,14 @@ viewsource clean.<br>
 > *Untuk mengelabui refresh bug milik firefox, gunakan vsp_kill() di awal kode dibawah require dan di akhir kode.*<br>
 > *abaikan PHP warning tentang session*<br><br>
 
+# importing viewsource_clean
+
+```
+<?php
+require "/path/to/your/folder/viewsource_clean.php;
+/*code goes here*/
+```
+
 # fitur (naked) v2.0.2 UP
 ```
 vsp_inspect(true/false);
