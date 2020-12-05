@@ -106,7 +106,7 @@ yang artinya jika memasukan paramter selain yang terdefinisi, fungsi `vsp_defaul
 
 ### DefaultSet Type 1 (bypass/file)
 ```
-vsp_default(<b>ACTIVE</b>,<b>FILE_PATH</b>,<b>LOAD?</b>);
+vsp_default(ACTIVE,FILE_PATH,LOAD);
 vsp_default(true/false,$file_path  ,true/false);
 ```
 <b>ACTIVE</b>:<br>
